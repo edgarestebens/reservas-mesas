@@ -164,6 +164,16 @@ La muestra de CI está en `.github/workflows/tests.yml` y corre las mismas prueb
 
 Para publicar en Railway desde GitHub, sigue `DESPLIEGUE.md`. Las Variables del servicio remoto reemplazan al `.env` local; nunca subas secretos al repositorio.
 
+Servicio publicado:
+
+| Recurso | URL |
+| --- | --- |
+| Docs (Swagger) | https://reservas-mesas-production.up.railway.app/docs |
+| Mesas | https://reservas-mesas-production.up.railway.app/mesas |
+| Reservas | https://reservas-mesas-production.up.railway.app/reservas |
+
+Usa `https://`. La dirección base `https://reservas-mesas-production.up.railway.app` responde `{"detail":"Not Found"}` porque esta API no tiene página de inicio en `/`. Abre `/docs`, `/mesas` o `/reservas`.
+
 Repositorio: https://github.com/edgarestebens/reservas-mesas
 
 ## Alcance pendiente
