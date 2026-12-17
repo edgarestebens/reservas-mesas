@@ -158,7 +158,13 @@ MongoDB se simula en memoria con `mongomock`. Identifica ese resultado como simu
 python -m pytest -q
 ```
 
-La muestra de CI está en `.github/workflows/tests.yml` y corre las mismas pruebas.
+La muestra de CI está en `.github/workflows/tests.yml` y corre las mismas pruebas. Ese Action no publica el servicio.
+
+## Despliegue
+
+Para publicar en Railway desde GitHub, sigue `DESPLIEGUE.md`. Las Variables del servicio remoto reemplazan al `.env` local; nunca subas secretos al repositorio.
+
+Repositorio: https://github.com/edgarestebens/reservas-mesas
 
 ## Alcance pendiente
 

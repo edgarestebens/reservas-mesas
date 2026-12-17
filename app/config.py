@@ -1,4 +1,7 @@
-"""Configuración local. Atlas y colecciones de práctica, sin secretos de acceso."""
+"""Configuración local. Atlas y colecciones de práctica, sin secretos de acceso.
+
+En Railway se configuran en Variables; localmente se leen desde .env.
+"""
 
 import os
 from pathlib import Path

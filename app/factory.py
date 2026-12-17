@@ -14,7 +14,7 @@ from .service import Servicio
 
 def make_repository() -> MongoStore:
     if not config.MONGODB_URI:
-        raise RuntimeError("Configura MONGODB_URI en el archivo local .env")
+        raise RuntimeError("Configura MONGODB_URI en .env o en las Variables del servicio")
     client = MongoClient(config.MONGODB_URI, tz_aware=True, serverSelectionTimeoutMS=3000)
     return MongoStore(
         client,
@@ -43,7 +43,7 @@ def create_app(repository_factory=None) -> FastAPI:
                 repository.client.close()
             # No mostrar la excepción original: puede contener datos de conexión.
             raise RuntimeError(
-                "No se pudo iniciar MongoDB. Revisa MONGODB_URI en .env, "
+                "No se pudo iniciar MongoDB. Revisa MONGODB_URI, "
                 "usuario, contraseña, permisos, IP autorizada y red. "
                 "Consulta README.md; no compartas la URI."
             ) from None
