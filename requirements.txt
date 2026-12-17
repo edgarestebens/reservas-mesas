@@ -1,0 +1,10 @@
+# Versiones ensayadas el 9 de diciembre de 2026
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pymongo==4.20.3
+python-dotenv==1.2.4
+PyJWT==2.15.1
+pwdlib[argon2]==0.4.2
+python-multipart==0.0.34
+starlette==1.10.0
